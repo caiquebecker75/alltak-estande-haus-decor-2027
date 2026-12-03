@@ -1,0 +1,68 @@
+{
+ "bancada": {
+  "titulo": "Bancada de ativação",
+  "L": 4.8,
+  "P": 2.2,
+  "A": 1.47
+ },
+ "rack": {
+  "titulo": "Rack solto (2 módulos)",
+  "L": 1.74,
+  "P": 0.45,
+  "A": 2.0
+ },
+ "testeira_decor": {
+  "titulo": "Testeira Alltak Decor",
+  "L": 4.02,
+  "P": 2.53,
+  "A": 1.0
+ },
+ "testeira_revest": {
+  "titulo": "Testeira Revest Fácil",
+  "L": 4.02,
+  "P": 2.57,
+  "A": 1.0
+ },
+ "praticavel_parede": {
+  "titulo": "Praticável · parede",
+  "L": 1.64,
+  "P": 1.64,
+  "A": 2.63
+ },
+ "praticavel_pia": {
+  "titulo": "Praticável · pia",
+  "L": 1.64,
+  "P": 1.64,
+  "A": 3.18
+ },
+ "praticavel_movel": {
+  "titulo": "Praticável · móvel",
+  "L": 1.64,
+  "P": 1.68,
+  "A": 2.63
+ },
+ "praticavel_geladeira": {
+  "titulo": "Praticável · geladeira",
+  "L": 1.64,
+  "P": 1.64,
+  "A": 2.63
+ },
+ "bar": {
+  "titulo": "Balcão do bar com equipamento",
+  "L": 0.75,
+  "P": 3.07,
+  "A": 1.58
+ },
+ "bistro": {
+  "titulo": "Mesa bistrô com 3 banquetas",
+  "L": 1.24,
+  "P": 1.1,
+  "A": 1.12
+ },
+ "kit_aplicacao": {
+  "titulo": "Kit de aplicação (1 posto)",
+  "L": 0.85,
+  "P": 0.36,
+  "A": 0.24
+ }
+}
