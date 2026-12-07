@@ -3,25 +3,37 @@
   "titulo": "Bancada de ativação",
   "L": 4.8,
   "P": 2.2,
-  "A": 1.47
+  "A": 1.75
  },
- "rack": {
-  "titulo": "Rack solto (2 módulos)",
-  "L": 1.74,
-  "P": 0.45,
-  "A": 2.0
+ "expositores": {
+  "titulo": "Expositores Alltak (5 peças)",
+  "L": 4.32,
+  "P": 0.46,
+  "A": 2.1
+ },
+ "expositor_grande": {
+  "titulo": "Expositor com cesto e banner",
+  "L": 0.8,
+  "P": 0.41,
+  "A": 2.1
+ },
+ "expositor_rack": {
+  "titulo": "Expositor com rack inclinado",
+  "L": 0.52,
+  "P": 0.46,
+  "A": 2.1
  },
  "testeira_decor": {
   "titulo": "Testeira Alltak Decor",
   "L": 4.02,
   "P": 2.53,
-  "A": 1.0
+  "A": 1.02
  },
  "testeira_revest": {
   "titulo": "Testeira Revest Fácil",
   "L": 4.02,
   "P": 2.57,
-  "A": 1.0
+  "A": 1.02
  },
  "praticavel_parede": {
   "titulo": "Praticável · parede",
@@ -48,10 +60,10 @@
   "A": 2.63
  },
  "bar": {
-  "titulo": "Balcão do bar com equipamento",
-  "L": 0.75,
-  "P": 3.07,
-  "A": 1.58
+  "titulo": "Balcão do bar (trapézio)",
+  "L": 0.73,
+  "P": 2.71,
+  "A": 1.59
  },
  "bistro": {
   "titulo": "Mesa bistrô com 3 banquetas",

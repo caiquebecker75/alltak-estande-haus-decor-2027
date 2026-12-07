@@ -136,3 +136,11 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .tela .vd-pq{position:static;width:auto}
 .cel .cn-itens{grid-template-columns:1fr}
 .cel .gl-mini li span,.cel .gl-palco figcaption{font-size:14px!important}
+/* ajustes do cliente */
+.cel .aj-t,.cel .aj-lead,.cel .aj-g{position:static!important;width:auto!important;max-width:none}
+.cel .aj-g{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;gap:14px}
+.cel .aj-g figure{flex:none;height:190px}
+.cel .aj-g li.aj-pq{grid-column:1/-1}
+.cel .aj-g em{font-size:17px}
+.cel .aj-g span{font-size:15px}
+.cel .tela .aj-g .aj-pq .pq{font-size:15px}

@@ -671,3 +671,19 @@ figure{margin:0}
 .cen-workshop .cn-h{display:none}
 .cen-workshop .cn-itens{grid-area:i}
 .cen-workshop .cn-t .pq{grid-area:q;margin:0}
+
+/* 03b ajustes do cliente: sete cartões */
+.aj-t{position:absolute;left:96px;top:128px}
+.aj-t h2{font-size:54px;margin-top:12px}
+.aj-lead{position:absolute;left:760px;right:96px;top:196px;font-size:18px;line-height:1.45;max-width:640px}
+.aj-g{list-style:none;position:absolute;left:96px;right:96px;top:330px;bottom:56px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:18px}
+.aj-g li{background:#fff;display:flex;flex-direction:column;box-shadow:0 12px 26px rgba(0,32,91,.12);min-height:0}
+.aj-g figure{margin:0;flex:1;min-height:0;overflow:hidden;background:var(--paper)}
+.aj-g figure img{width:100%;height:100%;object-fit:cover;display:block}
+.aj-g figure.it{background:#fff}
+.aj-g figure.it img{object-fit:contain;padding:8px}
+.aj-g li div{padding:12px 16px 14px}
+.aj-g em{display:block;font-style:normal;font-family:var(--titulo);font-weight:800;font-size:21px;text-transform:uppercase;line-height:1;color:var(--vm);margin-bottom:6px}
+.aj-g span{display:block;font-size:14px;line-height:1.35}
+.aj-g li.aj-pq{background:none;box-shadow:none;justify-content:center}
+.tela .aj-g .aj-pq .pq{margin:0;font-size:15px}
