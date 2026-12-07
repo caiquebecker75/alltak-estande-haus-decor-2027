@@ -7,20 +7,20 @@
  },
  "expositores": {
   "titulo": "Expositores Alltak (5 peças)",
-  "L": 4.32,
-  "P": 0.46,
+  "L": 4.33,
+  "P": 0.48,
   "A": 2.1
  },
  "expositor_grande": {
   "titulo": "Expositor com cesto e banner",
-  "L": 0.8,
-  "P": 0.41,
+  "L": 0.7,
+  "P": 0.4,
   "A": 2.1
  },
  "expositor_rack": {
   "titulo": "Expositor com rack inclinado",
-  "L": 0.52,
-  "P": 0.46,
+  "L": 0.53,
+  "P": 0.48,
   "A": 2.1
  },
  "testeira_decor": {
