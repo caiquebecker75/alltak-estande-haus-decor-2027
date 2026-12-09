@@ -981,6 +981,10 @@ figure{margin:0}
 .aj-g span{display:block;font-size:14px;line-height:1.35}
 .aj-g li.aj-pq{background:none;box-shadow:none;justify-content:center}
 .tela .aj-g .aj-pq .pq{margin:0;font-size:15px}
+/* segunda rodada de ajustes: quatro cartões numa linha e o Por quê embaixo */
+.aj2 .aj-g{grid-template-rows:1fr auto}
+.aj2 .aj-g li.aj-pq{grid-column:1/-1;align-items:flex-start}
+.aj2 .aj-g li.aj-pq .pq{max-width:900px}
 
 /* ===== celular: telas empilhadas, sem escala e sem rolagem lateral ===== */
 html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--paper)}
